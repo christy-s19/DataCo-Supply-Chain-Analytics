@@ -97,7 +97,8 @@ DataCo-Supply-Chain-Analytics/
 │
 ├── SQL/
 │   ├── README.md
-│   └── SQL query files
+|   ├── dataco_supply_chain_analysis.sql
+│   └── dataco_product_analytics_queries.sql
 │
 ├── PowerBI/
 |   ├── README.md

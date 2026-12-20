@@ -100,15 +100,16 @@ DataCo-Supply-Chain-Analytics/
 │   └── SQL query files
 │
 ├── PowerBI/
-│   └── README.md
+|   ├── README.md
+│   └── DataCo_Supply_Chain_Analytics.pbix
 │
 ├── Dashboard-Screenshots/
 │   ├── README.md
-│   ├── 01_Cover_Page.webp
-│   ├── 02_Executive_Overview.webp
-│   ├── 03_Supply_Chain_Analysis.webp
-│   ├── 04_Customer_Product_Analytics.webp
-│   └── 05_Cohort_Retention_Analytics.webp
+│   ├── 01_Cover_Page.PNG
+│   ├── 02_Executive_Overview.PNG
+│   ├── 03_Supply_Chain_Analysis.PNG
+│   ├── 04_Customer_Product_Analytics.PNG
+│   └── 05_Cohort_Retention_Analytics.PNG
 │
 └── README.md
 ```

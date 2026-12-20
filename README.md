@@ -142,6 +142,40 @@ Covers:
 - Delivery experience and repeat purchasing
 - Market performance analysis
 
+## Key Business Insights
+
+The analysis of the DataCo Smart Supply Chain dataset revealed several business observations across sales, profitability, delivery performance and customer behaviour.
+
+### 1. Sales and Profitability
+- The business recorded approximately **$37 million in total sales** and **$4 million in total profit**.
+- The overall reported profit margin was **10.78%**.
+- Europe and LATAM were the leading markets by sales.
+- Fishing was the highest-profit category in the displayed product category comparison.
+
+### 2. Supply Chain and Delivery Performance
+- Approximately **54.82% of orders were classified as late deliveries**, highlighting delivery performance as an important operational concern.
+- Average shipping duration was **3.50 days**.
+- Western Europe and Central America recorded relatively high late-order volumes in the regional comparison.
+- Same Day shipping showed a 49.26% on-time delivery rate, compared with 19.20% for Second Class and 19.10% for Standard Class.
+
+### 3. Customer and Product Analytics
+- The analysis covered approximately **21,000 customers**, including around **12,000 repeat customers**.
+- The reported average order value was **$559**.
+- Fishing, Cleats and Camping & Hiking were among the leading categories by displayed profitability.
+- Customer-segment analysis showed that the Customer segment contributed the highest sales, followed by Corporate and Home Office.
+
+### 4. Customer Retention and Purchasing Behaviour
+- Approximately **57% of customers were repeat customers**.
+- Average orders per customer were approximately **3**.
+- Customer segmentation identified approximately 9,000 one-time buyers, 8,000 repeat buyers and 4,000 loyal customers.
+- Customers with on-time delivery experience showed a 72.72% repeat-customer percentage, compared with 69.50% among customers with late delivery experience.
+
+### Business Implications
+
+The findings highlight opportunities to investigate delivery inefficiencies, improve regional logistics performance, understand category-level profitability and strengthen customer retention.
+
+The comparison of repeat purchasing across delivery experiences also provides a useful starting point for investigating the relationship between delivery performance and customer loyalty.
+
 ## Key Business Areas Explored
 
 | Business Area | Analytical Focus |

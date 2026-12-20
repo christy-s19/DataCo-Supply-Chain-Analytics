@@ -20,7 +20,7 @@ The objective is to understand operational performance, identify delivery ineffi
 
 ### 1. Executive Overview
 
-![Executive Overview](Dashboard-Screenshots/02_Executive_Overview.webp)
+![Executive Overview](Dashboard-Screenshots/02_Executive_Overview.PNG)
 
 Provides a high-level view of business performance through:
 - Total Sales and Total Profit
@@ -33,7 +33,7 @@ Provides a high-level view of business performance through:
 
 ### 2. Supply Chain and Delivery Analysis
 
-![Supply Chain Analysis](Dashboard-Screenshots/03_Supply_Chain_Analysis.webp)
+![Supply Chain Analysis](Dashboard-Screenshots/03_Supply_Chain_Analysis.PNG)
 
 Evaluates logistics and delivery performance through:
 - Average Shipping Days
@@ -44,7 +44,7 @@ Evaluates logistics and delivery performance through:
 
 ### 3. Customer and Product Analytics
 
-![Customer and Product Analytics](Dashboard-Screenshots/04_Customer_Product_Analytics.webp)
+![Customer and Product Analytics](Dashboard-Screenshots/04_Customer_Product_Analytics.PNG)
 
 Explores customer purchasing behaviour and product performance through:
 - Total and Repeat Customers
@@ -56,7 +56,7 @@ Explores customer purchasing behaviour and product performance through:
 
 ### 4. Cohort and Retention Analytics
 
-![Cohort and Retention Analytics](Dashboard-Screenshots/05_Cohort_Retention_Analytics.webp)
+![Cohort and Retention Analytics](Dashboard-Screenshots/05_Cohort_Retention_Analytics.PNG)
 
 Analyses customer engagement and retention through:
 - Monthly Active Customers
@@ -67,7 +67,7 @@ Analyses customer engagement and retention through:
 
 ### 5. Cover Page
 
-![Project Cover](Dashboard-Screenshots/01_Cover_Page.webp)
+![Project Cover](Dashboard-Screenshots/01_Cover_Page.PNG)
 
 ## SQL Analysis
 

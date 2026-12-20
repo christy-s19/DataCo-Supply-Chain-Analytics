@@ -1,94 +1,156 @@
 # DataCo Smart Supply Chain Analytics
 
-An end-to-end business analytics project analysing supply chain operations, sales performance, product profitability, customer behaviour, delivery efficiency and customer retention using the DataCo Smart Supply Chain dataset.
+An end-to-end business analytics project using **PostgreSQL, SQL and Microsoft Power BI** to analyse supply chain operations, sales performance, product profitability, customer behaviour and customer retention.
 
 ## Project Overview
 
-This project uses SQL, PostgreSQL and Power BI to transform raw supply chain data into actionable business insights.
+The project explores the DataCo Smart Supply Chain dataset to understand business performance across sales, logistics, products and customers.
 
-The objective is to understand operational performance, identify delivery inefficiencies, evaluate product and customer profitability, and analyse customer purchasing and retention patterns.
+Using SQL for data analysis and Power BI for interactive visualisation, the project examines operational inefficiencies, delivery performance, profitability patterns and customer purchasing behaviour.
+
+The objective is to translate raw supply chain data into meaningful business insights that can support data-driven decision-making.
+
+## Business Objectives
+
+- Evaluate overall sales and profitability performance.
+- Analyse delivery efficiency and identify patterns in late deliveries.
+- Understand product and category-level profitability.
+- Examine customer purchasing behaviour and repeat purchases.
+- Analyse customer retention through monthly cohort analysis.
+- Explore the relationship between discounts, profitability and customer behaviour.
+
+## Dataset
+
+**Dataset:** DataCo Smart Supply Chain Dataset  
+**Source:** Kaggle
+
+The dataset contains supply chain, order, product, customer, sales and delivery-related information.
+
+The analysis uses order and order-item-level information. Care is taken to distinguish order-level metrics from item-level metrics to avoid duplicate counting.
 
 ## Technology Stack
 
-- **Database:** PostgreSQL
-- **SQL Environment:** pgAdmin 4
-- **Data Visualisation:** Microsoft Power BI
-- **Data Preparation:** SQL and Power Query
-- **Version Control:** Git and GitHub
+| Technology | Purpose |
+|---|---|
+| PostgreSQL | Database management and SQL analysis |
+| pgAdmin 4 | SQL development and execution |
+| Microsoft Power BI | Interactive dashboards and visualisation |
+| Power Query | Data transformation |
+| Git and GitHub | Version control and project documentation |
 
-## Dashboard Pages
+## Data Analysis Workflow
 
-### 1. Executive Overview
+1. **Data Preparation:** Prepared and structured the supply chain dataset for analysis.
+2. **Database Management:** Used PostgreSQL to store and query the analytical dataset.
+3. **SQL Analysis:** Developed SQL queries for operational, sales, product and customer analytics.
+4. **Data Modelling:** Connected the cleaned dataset to Power BI.
+5. **Visualisation:** Developed a multi-page interactive dashboard to explore business performance.
+6. **Business Analysis:** Examined operational trends, profitability, customer behaviour and retention patterns.
+
+## Power BI Dashboard
+
+The Power BI report consists of five pages.
+
+### 1. Cover Page
+
+![Project Cover](Dashboard-Screenshots/01_Cover_Page.PNG)
+
+Introduces the project and its analytical scope.
+
+### 2. Executive Overview
 
 ![Executive Overview](Dashboard-Screenshots/02_Executive_Overview.PNG)
 
-Provides a high-level view of business performance through:
+Provides a consolidated view of business performance through:
+
 - Total Sales and Total Profit
 - Total Orders and Profit Margin
 - Late Delivery Percentage
 - Sales trends over time
 - Top-performing markets
-- Most profitable product categories
+- Product category profitability
 - Order distribution by delivery status
 
-### 2. Supply Chain and Delivery Analysis
+### 3. Supply Chain and Delivery Analysis
 
 ![Supply Chain Analysis](Dashboard-Screenshots/03_Supply_Chain_Analysis.PNG)
 
-Evaluates logistics and delivery performance through:
+Evaluates operational and logistics performance through:
+
 - Average Shipping Days
 - On-Time and Late Delivery Rates
-- Region-wise delivery performance
+- Regional delivery performance
 - Delivery performance by shipping mode
 - Delivery status distribution
 
-### 3. Customer and Product Analytics
+### 4. Customer and Product Analytics
 
 ![Customer and Product Analytics](Dashboard-Screenshots/04_Customer_Product_Analytics.PNG)
 
-Explores customer purchasing behaviour and product performance through:
+Explores customer purchasing patterns and product performance through:
+
 - Total and Repeat Customers
 - Average Order Value
 - Average Discount Amount
-- Customer Segment Performance
+- Customer Segmentation
 - Product and Category Profitability
 - Discount versus Profitability Analysis
 
-### 4. Cohort and Retention Analytics
+### 5. Cohort and Retention Analytics
 
 ![Cohort and Retention Analytics](Dashboard-Screenshots/05_Cohort_Retention_Analytics.PNG)
 
-Analyses customer engagement and retention through:
+Examines customer engagement and retention through:
+
 - Monthly Active Customers
 - Customer Type Segmentation
 - Repeat Customer Percentage
-- Repeat Customer Behaviour by Delivery Experience
+- Repeat Purchase Behaviour by Delivery Experience
 - Monthly Cohort Retention Analysis
-
-### 5. Cover Page
-
-![Project Cover](Dashboard-Screenshots/01_Cover_Page.PNG)
 
 ## SQL Analysis
 
-PostgreSQL was used to perform business-oriented analysis, including:
+The project includes two SQL scripts containing core and advanced business analytics queries.
 
+### 1. Supply Chain Analytics
+
+File: `SQL/dataco_supply_chain_analysis.sql`
+
+Covers:
+
+- Data exploration and validation
 - Sales and profitability analysis
-- Customer segmentation based on purchasing behaviour
-- Product profitability ranking
-- Monthly sales trends and running totals
-- Month-over-month sales growth
-- Customer cohort and retention analysis
+- Delivery status analysis
+- Late delivery analysis by region
+- Shipping mode performance
+- Product category performance
+- Market and customer segment analysis
+- Monthly sales trends
+- Discount and profitability analysis
 
-The SQL scripts are available in the `SQL` folder.
+### 2. Product and Customer Analytics
+
+File: `SQL/dataco_product_analytics_queries.sql`
+
+Covers:
+
+- Customer segmentation
+- Monthly cohort retention
+- Cumulative sales and month-over-month growth
+- Product profitability ranking
+- Discount exposure and repeat purchasing
+- Delivery experience and repeat purchasing
+- Market performance analysis
 
 ## Key Business Areas Explored
 
-1. **Sales Performance:** Understanding sales trends, profitability and market contribution.
-2. **Operational Efficiency:** Identifying delivery delays and evaluating shipping performance.
-3. **Product Performance:** Analysing category-level profitability and discount patterns.
-4. **Customer Behaviour:** Understanding repeat purchases and customer segmentation.
-5. **Customer Retention:** Measuring customer activity and retention across acquisition cohorts.
+| Business Area | Analytical Focus |
+|---|---|
+| Sales Performance | Sales trends, profitability and market contribution |
+| Operational Efficiency | Delivery delays and shipping performance |
+| Product Analytics | Product profitability and discount patterns |
+| Customer Analytics | Customer segmentation and repeat purchasing |
+| Retention Analytics | Cohort analysis and customer retention |
 
 ## Repository Structure
 
@@ -97,11 +159,11 @@ DataCo-Supply-Chain-Analytics/
 │
 ├── SQL/
 │   ├── README.md
-|   ├── dataco_supply_chain_analysis.sql
+│   ├── dataco_supply_chain_analysis.sql
 │   └── dataco_product_analytics_queries.sql
 │
 ├── PowerBI/
-|   ├── README.md
+│   ├── README.md
 │   └── DataCo_Supply_Chain_Analytics.pbix
 │
 ├── Dashboard-Screenshots/
@@ -115,6 +177,15 @@ DataCo-Supply-Chain-Analytics/
 └── README.md
 ```
 
+## How to Explore the Project
+
+1. Browse the SQL folder to explore the analytical queries.
+2. Open the Power BI folder to access the `.pbix` report.
+3. Browse Dashboard-Screenshots to preview the report pages.
+4. Review the SQL README files for additional documentation.
+
 ## Project Objective
 
-To demonstrate practical business analytics capabilities by combining SQL-based data analysis with interactive Power BI reporting to derive insights into supply chain operations, commercial performance and customer retention.
+This project demonstrates the application of SQL, PostgreSQL and Power BI to solve business-oriented analytical problems involving supply chain operations, commercial performance, product profitability and customer retention.
+
+**Skills Demonstrated:** SQL, PostgreSQL, Data Analysis, Data Transformation, Business Analytics, Customer Analytics, Product Analytics, Supply Chain Analytics, Cohort Analysis and Power BI.
